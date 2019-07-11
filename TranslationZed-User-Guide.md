@@ -1,8 +1,8 @@
-Getting Started With Translatoid
+Getting Started With TranslationZed
 
-Hello there intrepid tester! Allow me to introduce the first version of Translatoid, a rather bare bones translation tool that will hopefully aid in the task of translating Project Zomboid. The most important thing at this juncture, is that I don’t necessarily expect this tool to fully replace the workflow that you already use in translating. I would of course like it to, but at this point I am acutely aware of the fact that the tool is not perfect. I need information about how people use the tool, what things they want added, so be sure to let me know of any Quality of Life changes you would like in order to improve the tool.
+Hello there intrepid tester! Allow me to introduce the first version of TranslationZed, a rather bare bones translation tool that will hopefully aid in the task of translating Project Zomboid. The most important thing at this juncture, is that I don’t necessarily expect this tool to fully replace the workflow that you already use in translating. I would of course like it to, but at this point I am acutely aware of the fact that the tool is not perfect. I need information about how people use the tool, what things they want added, so be sure to let me know of any Quality of Life changes you would like in order to improve the tool.
 
-First things first, boot up Translatoid.exe to see what we have. First thing you will see is some GitHub information, that has been disabled in this version so you can ignore it for now.
+First things first, boot up TranslationZed.exe to see what we have. First thing you will see is some GitHub information, that has been disabled in this version so you can ignore it for now.
 
 From here you want to go to “File” and “Open” Navigate to the folder that lists all the languages for Project Zomboid. This may be in your media/lua/shared/Translate or if you downloaded the GitHub repo for translations, that will be wherever you placed the folder you downloaded. Click select folder.
 
