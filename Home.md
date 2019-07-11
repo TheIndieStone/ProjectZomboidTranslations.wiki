@@ -2,7 +2,7 @@ Welcome to the Project Zomboid Translation Wiki
 
 Useful Links:
 
-Translatoid Tool: https://github.com/TheIndieStone/ProjectZomboidTranslations/releases
+TranslationZed Tool: https://github.com/TheIndieStone/ProjectZomboidTranslations/releases
 
 Translation Forum Thread: https://theindiestone.com/forums/index.php?/topic/23806-official-translation-files-v2/
 
